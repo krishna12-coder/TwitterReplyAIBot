@@ -1,0 +1,106 @@
+[2025-08-18 14:05:53] INFO: ✅ Booting bot for 1 handle(s)…
+[2025-08-18 14:09:26] INFO: ✅ Booting bot for 1 handle(s)…
+[2025-08-18 14:38:19] INFO: ✅ Booting bot for 1 handle(s)…
+[2025-08-18 14:43:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 14:43:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 14:43:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 14:48:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 14:48:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 14:48:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 14:53:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 14:53:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 14:53:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 14:58:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 14:58:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 14:58:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:03:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:03:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:03:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:08:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:08:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:08:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:13:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:13:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:13:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:18:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:18:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:18:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:23:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:23:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:23:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:28:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:28:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:28:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:33:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:33:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:33:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:38:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:38:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:38:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:43:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:43:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:43:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:48:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:48:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:48:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:53:19] DEBUG: 🔎 Polling @elonmusk
+[2025-08-18 15:53:19] ERROR: ❌ HTTP 401: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-18 15:53:19] ERROR: ❌ Polling error: {"title":"Unauthorized","type":"about:blank","status":401,"detail":"Unauthorized"}
+[2025-08-21 19:18:00] INFO: ✅ Booting bot for 1 handle(s)…
+[2025-08-21 19:23:00] DEBUG: 🔎 Polling @JoeBiden
+[2025-08-21 19:23:03] INFO: 📊 API usage — GET: 1 / POST: 0
+[2025-08-21 19:23:13] INFO: 🆕 New tweet from @JoeBiden: 1943323782493450334
+[2025-08-21 19:23:13] DEBUG: ⏭ Tweet ignoré pour limiter les appels
+[2025-08-21 19:24:13] INFO: 🆕 New tweet from @JoeBiden: 1949995617981214961
+[2025-08-21 19:24:15] DEBUG: OpenAI generated response
+[2025-08-21 19:24:17] DEBUG: 💬 Replied to tweet 1949995617981214961
+[2025-08-21 19:24:17] INFO: 📤 Replied — Total sent: 1
+[2025-08-21 19:24:17] INFO: 📊 API usage — GET: 1 / POST: 1
+[2025-08-21 19:25:01] INFO: 📊 API usage — GET: 2 / POST: 1
+[2025-08-21 19:26:01] INFO: 🆕 New tweet from @JoeBiden: 1954899896655368252
+[2025-08-21 19:26:01] DEBUG: ⏭ Tweet ignoré pour limiter les appels
+[2025-08-21 19:27:01] INFO: 🆕 New tweet from @JoeBiden: 1956130714006831577
+[2025-08-21 19:27:01] DEBUG: ⏭ Tweet ignoré pour limiter les appels
+[2025-08-21 19:35:30] INFO: ✅ Booting bot for 1 handle(s)…
+[2025-08-21 19:40:30] DEBUG: 🔎 Polling @JoeBiden
+[2025-08-21 19:40:32] INFO: 📊 API usage — GET: 1 / POST: 0
+[2025-08-21 19:40:42] INFO: 🆕 New tweet from @JoeBiden: 1943323782493450334
+[2025-08-21 19:40:42] DEBUG: ⏭ Tweet skipped to limit calls
+[2025-08-21 19:42:42] INFO: 🆕 New tweet from @JoeBiden: 1954899896655368252
+[2025-08-21 19:42:42] DEBUG: ⏭ Tweet skipped to limit calls
+[2025-08-21 19:43:42] INFO: 🆕 New tweet from @JoeBiden: 1956130714006831577
+[2025-08-21 19:43:42] DEBUG: ⏭ Tweet skipped to limit calls
+[2025-08-21 19:44:42] INFO: 🆕 New tweet from @JoeBiden: 1957798357172109681
+[2025-08-21 19:44:42] DEBUG: ⏭ Tweet skipped to limit calls
+[2025-08-21 19:45:30] DEBUG: 🔎 Polling @JoeBiden
+[2025-08-21 19:45:30] ERROR: ❌ HTTP 429: {"title":"Too Many Requests","detail":"Too Many Requests","type":"about:blank","status":429}
+[2025-08-21 19:45:31] WARN: ⛔️ Rate limit hit in Polling. Pausing for 602s (until 19:55:32)…
+[2025-08-21 19:50:30] WARN: ⏳ Waiting for rate-limit reset (302s)
+[2025-08-21 19:55:30] WARN: ⏳ Waiting for rate-limit reset (2s)
+[2025-08-21 19:57:49] INFO: ✅ Booting bot for 1 handle(s)…
+[2025-08-21 20:00:52] INFO: ✅ Booting bot for 2 handle(s)…
+[2025-08-21 20:05:52] DEBUG: 🔎 Polling @elonmusk
+[2025-08-21 20:05:52] DEBUG: 🔎 Polling @JoeBiden
+[2025-08-21 20:05:55] INFO: 📊 API usage — GET: 2 / POST: 0
+[2025-08-21 20:05:56] ERROR: ❌ HTTP 429: {"title":"Too Many Requests","detail":"Too Many Requests","type":"about:blank","status":429}
+[2025-08-21 20:05:56] WARN: ⛔️ Rate limit hit in Polling. Pausing for 899s (until 20:20:55)…
+[2025-08-21 20:06:05] INFO: 🆕 New tweet from @elonmusk: 1958504034341691508
+[2025-08-21 20:06:05] DEBUG: ⏭ Tweet skipped to limit calls
+[2025-08-21 20:07:05] INFO: 🆕 New tweet from @elonmusk: 1958505426628104265
+[2025-08-21 20:07:07] DEBUG: OpenAI generated response
+[2025-08-21 20:07:10] DEBUG: 💬 Replied to tweet 1958505426628104265
+[2025-08-21 20:07:10] INFO: 📤 Replied — Total sent: 1
+[2025-08-21 20:07:10] INFO: 📊 API usage — GET: 2 / POST: 1
+[2025-08-21 20:07:53] INFO: 📊 API usage — GET: 3 / POST: 1
+[2025-08-21 20:08:53] INFO: 🆕 New tweet from @elonmusk: 1958510391568351265
+[2025-08-21 20:08:53] DEBUG: ⏭ Tweet skipped to limit calls
+[2025-08-21 20:09:53] INFO: 🆕 New tweet from @elonmusk: 1958512746724487602
+[2025-08-21 20:09:54] DEBUG: OpenAI generated response
+[2025-08-21 20:10:52] WARN: ⏳ Waiting for rate-limit reset (603s)
+[2025-08-21 20:13:10] DEBUG: 💬 Replied to tweet 1958512746724487602
+[2025-08-21 20:13:10] INFO: 📤 Replied — Total sent: 2
+[2025-08-21 20:13:10] INFO: 📊 API usage — GET: 3 / POST: 2
+[2025-08-21 20:13:11] ERROR: ❌ HTTP 429: {"title":"Too Many Requests","detail":"Too Many Requests","type":"about:blank","status":429}
+[2025-08-21 20:13:11] WARN: ⛔️ Rate limit hit in handleTweet. Pausing for 581s (until 20:22:52)…
+[2025-08-21 20:14:11] INFO: 🆕 New tweet from @elonmusk: 1958514526850302406
+[2025-08-21 20:14:11] DEBUG: ⏭ Tweet skipped to limit calls
